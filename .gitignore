@@ -30,3 +30,5 @@ Thumbs.db
 .cache/
 .large.txt
 .requests.http
+/17-sql/.env
+/forlabmobd/
